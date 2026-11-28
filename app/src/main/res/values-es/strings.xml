@@ -3678,6 +3678,9 @@
     <string name="aero_cast_cancel">Cancelar</string>
     <string name="aero_cast_button">Transmitir pantalla al televisor</string>
     <string name="aero_cast_searching">Buscando Chromecast en esta red…</string>
+    <string name="aero_cast_latency_note">Game-Aero transmite a la TV con el receptor multimedia de Google, que guarda varios segundos en búfer: sirve para ver, no para jugar. Para jugar con baja latencia usa la transmisión de pantalla del propio teléfono.</string>
+    <string name="aero_cast_system_cast">Abrir la transmisión de pantalla del sistema</string>
+    <string name="aero_cast_system_manual">Abre el panel rápido y pulsa Transmitir / Smart View para duplicar la pantalla.</string>
     <string name="aero_cast_audio">Transmitir audio</string>
     <string name="aero_cast_audio_unavailable">La captura de audio no está disponible en este dispositivo; se transmite solo video.</string>
     <string name="aero_cast_audio_denied">Se negó el permiso de micrófono, así que la transmisión no tiene audio. Actívalo para escuchar Game-Aero en la TV.</string>

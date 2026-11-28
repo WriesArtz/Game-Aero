@@ -3806,6 +3806,9 @@
     <string name="aero_cast_cancel">Cancel</string>
     <string name="aero_cast_button">Cast screen to TV</string>
     <string name="aero_cast_searching">Searching for Chromecast devices on this network…</string>
+    <string name="aero_cast_latency_note">Game-Aero streams to the TV through Google's media receiver, which buffers several seconds: fine for watching, too slow for playing. For low-latency play, use your phone's own screen cast.</string>
+    <string name="aero_cast_system_cast">Open the system screen cast</string>
+    <string name="aero_cast_system_manual">Open the quick-settings panel and tap Cast / Smart View to mirror the screen.</string>
     <string name="aero_cast_audio">Stream audio</string>
     <string name="aero_cast_audio_unavailable">Audio capture is not available on this device; streaming video only.</string>
     <string name="aero_cast_audio_denied">Microphone permission was denied, so the stream has no audio. Allow it to hear Game-Aero on the TV.</string>

@@ -91,6 +91,22 @@ internal fun AeroScreenStreamSettingsDialog(
                     Switch(checked = audio, onCheckedChange = { audio = it })
                 }
                 Text(
+                    context.getString(R.string.aero_cast_latency_note),
+                    style = MaterialTheme.typography.bodySmall,
+                    modifier = Modifier.padding(top = 12.dp),
+                )
+                TextButton(onClick = {
+                    val opened = runCatching {
+                        context.startActivity(
+                            android.content.Intent(android.provider.Settings.ACTION_CAST_SETTINGS)
+                                .addFlags(android.content.Intent.FLAG_ACTIVITY_NEW_TASK),
+                        )
+                    }.isSuccess
+                    if (!opened) {
+                        app.gamenative.ui.util.SnackbarManager.show(context.getString(R.string.aero_cast_system_manual))
+                    }
+                }) { Text(context.getString(R.string.aero_cast_system_cast)) }
+                Text(
                     text = if (isStreaming) {
                         context.getString(R.string.aero_cast_streaming)
                     } else {
